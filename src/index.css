@@ -1,0 +1,22 @@
+body {
+  margin: 0;
+  font-family: 'Georgia', serif;
+}
+
+.hover-btn {
+  background: none;
+  border: none;
+  transition: color 0.3s ease;
+}
+
+.hover-ruby:hover {
+  color: rgb(79, 0, 0);
+}
+
+.hover-emerald:hover {
+  color: rgb(19, 51, 18);
+}
+
+.hover-sapphire:hover {
+  color: rgb(2, 18, 67);
+}
